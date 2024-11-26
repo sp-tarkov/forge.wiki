@@ -1,4 +1,4 @@
-Welcome to the forge wiki!
+## Welcome to the forge wiki!
 
 We highly recommend you setup the [full dev environment for windows](https://github.com/sp-tarkov/forge/wiki/Full-Windows-Dev-Env) when working on this site.
 
