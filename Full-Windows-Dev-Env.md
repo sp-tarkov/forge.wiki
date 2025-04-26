@@ -116,6 +116,14 @@ Run the following command to create each of the database tables and seed them wi
 sail artisan migrate:fresh --seed
 ```
 
+### Setup Storage Link
+
+Create the public storage link so that profile and mod images are accessible
+
+```bash
+sail artisan storage:link
+```
+
 ### Populate Meilisearch Indexes
 
 In order to populate the Meilisearch search indexes you must have a queue worker running. We use Horizon for this.
