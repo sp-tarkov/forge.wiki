@@ -13,8 +13,29 @@ Once Herd is installed open the settings and
 
 - Under the General tab, add a Herd path that should be used to serve sites from.  
     For example: `C:\Users\USER\Sites`. Ensure this directory exists.
-- Under the PHP tab, ensure that PHP v8.3 is installed
+- Under the PHP tab, ensure that PHP v8.4 is installed
 - Under the Node tab, ensure that Node v22 is installed
+
+## Install ImageMagic
+
+Right now the only additional PHP extension required is ImageMagic. The PHP extension has dependencies, which are easily met by installing the core ImageMagic program locally:  
+https://imagemagick.org/archive/binaries/ImageMagick-7.1.1-47-Q16-HDRI-x64-dll.exe
+
+> [!WARNING]
+> When installing this program please ensure that the "add directory to system path" option is enabled. All other options can be left as defaults.
+
+Download the ImageMagic PHP extension:  
+https://downloads.php.net/~windows/pecl/releases/imagick/3.8.0/php_imagick-3.8.0-8.4-nts-vs17-x64.zip
+
+Uncompress the ZIP and place the `php_imagick.dll` file here:  
+`C:\Users\USER\.config\herd\bin\php84\ext\`
+
+Next, open your `C:\Users\Refringe\.config\herd\bin\php84\php.ini` file and add the following line at the bottom of the "Dynamic Extensions" section to have PHP load the extension:
+```
+extension=imagick
+```
+
+Save the file, restart PHP in Herd ("Stop all services" then "Start all services"), and then restart any terminals.
 
 ## Clone Forge
 
