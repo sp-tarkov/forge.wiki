@@ -67,7 +67,7 @@ Within your Ubuntu WSL2 environment:
 cp .env.full .env
 
 # Pull down a docker container that will install the project's composer dependencies:  
-docker run --rm -u "$(id -u):$(id -g)" -v "$(pwd):/var/www/html" -w /var/www/html laravelsail/php83-composer:latest composer install --ignore-platform-reqs
+docker run --rm -u "$(id -u):$(id -g)" -v "$(pwd):/var/www/html" -w /var/www/html laravelsail/php84-composer:latest composer install --ignore-platform-reqs
 ```
 
 You should now have the `sail` script installed.
