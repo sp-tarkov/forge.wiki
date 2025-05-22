@@ -30,7 +30,7 @@ https://downloads.php.net/~windows/pecl/releases/imagick/3.8.0/php_imagick-3.8.0
 Uncompress the ZIP and place the `php_imagick.dll` file here:  
 `C:\Users\USER\.config\herd\bin\php84\ext\`
 
-Next, open your `C:\Users\Refringe\.config\herd\bin\php84\php.ini` file and add the following line at the bottom of the "Dynamic Extensions" section to have PHP load the extension:
+Next, open your `C:\Users\USER\.config\herd\bin\php84\php.ini` file and add the following line at the bottom of the "Dynamic Extensions" section to have PHP load the extension:
 ```
 extension=imagick
 ```
